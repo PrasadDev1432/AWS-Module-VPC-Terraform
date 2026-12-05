@@ -9,7 +9,7 @@ resource "aws_vpc" "main" {
     local.common_tags,
 
     {
-      Name = "${local.common_name_suffix}-vpc"
+      Name = "${local.common_names_suffix}-vpc"
     }
   )
 }
